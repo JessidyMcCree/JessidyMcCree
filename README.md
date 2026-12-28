@@ -41,9 +41,8 @@ I’m passionate about creating games and exploring game development. I study ga
 
 </div>
 <div align="center">
-  <a href="https://github.com/Jessidy/REPO_NAME">
   <a href="https://github.com/JessidyMcCree/Noxelia">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JessidyMcCree&repo=Jessidy-Optimizer&theme=transparent&title_color=60a5fa&text_color=dbeafe&icon_color=60a5fa&border_color=1e3a8a&bg_color=0f172a" alt="Noxelia" />
+  <img src="./profile/noxelia.svg" alt="Noxelia" />
 </a>
 </div>
 
@@ -53,13 +52,13 @@ I’m passionate about creating games and exploring game development. I study ga
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Jessidy&show_icons=true&hide_border=false&border_color=1e3a8a&bg_color=0f172a&title_color=60a5fa&icon_color=60a5fa&text_color=dbeafe&ring_color=2563eb&border_radius=12" alt="GitHub stats" />
+<img height="180" src="./profile/stats.svg" alt="GitHub stats" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jessidy&layout=compact&langs_count=8&border_color=1e3a8a&bg_color=0f172a&title_color=60a5fa&text_color=dbeafe&border_radius=12" alt="Top languages" />
+<img height="180" src="./profile/top-langs.svg" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Jessidy&background=0f172a&border=1e3a8a&stroke=1e3a8a&ring=2563eb&fire=60a5fa&currStreakNum=dbeafe&sideNums=dbeafe&currStreakLabel=60a5fa&sideLabels=93c5fd&dates=64748b&border_radius=12" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=JessidyMcCree&background=0f172a&border=1e3a8a&stroke=1e3a8a&ring=2563eb&fire=60a5fa&currStreakNum=dbeafe&sideNums=dbeafe&currStreakLabel=60a5fa&sideLabels=93c5fd&dates=64748b&border_radius=12" alt="GitHub streak" />
 
 <br/>
 
@@ -95,8 +94,8 @@ I’m passionate about creating games and exploring game development. I study ga
 
 <div align="center">
 
-<a href="https://github.com/Jessidy">
-  <img src="https://img.shields.io/badge/GitHub-Jessidy-0f172a?style=for-the-badge&logo=github&logoColor=60a5fa" alt="GitHub" />
+<a href="https://github.com/JessidyMcCree">
+  <img src="https://img.shields.io/badge/GitHub-JessidyMcCree-0f172a?style=for-the-badge&logo=github&logoColor=60a5fa" alt="GitHub" />
 </a>
 
 <a href="https://x.com/Jessiidy">
