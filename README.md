@@ -43,7 +43,7 @@ I’m passionate about creating games and exploring game development. I study ga
 <div align="center">
   <a href="https://github.com/Jessidy/REPO_NAME">
   <a href="https://github.com/JessidyMcCree/Noxelia">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JessidyMcCree&repo=Jessidy-Optimizer&theme=transparent&title_color=60a5fa&text_color=dbeafe&icon_color=60a5fa&border_color=1e3a8a&bg_color=0f172a" alt="Jessidy Optimizer" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JessidyMcCree&repo=Jessidy-Optimizer&theme=transparent&title_color=60a5fa&text_color=dbeafe&icon_color=60a5fa&border_color=1e3a8a&bg_color=0f172a" alt="Noxelia" />
 </a>
 </div>
 
