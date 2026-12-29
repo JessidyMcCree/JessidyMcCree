@@ -128,8 +128,8 @@
     <g transform="translate(30, 65)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#C1F12E" />
-      <text data-testid="lang-name" class="gray" x="15">Batchfile</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#012456" />
+      <text data-testid="lang-name" class="gray" x="15">PowerShell</text>
     </g>
     </g>
     </g>
